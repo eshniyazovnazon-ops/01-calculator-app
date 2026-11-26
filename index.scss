@@ -1,0 +1,56 @@
+$bg: #1e1e2e;
+$card: #2a2a40;
+$text: #ffffff;
+$accent: #6c63ff;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $bg;
+  font-family: Arial, sans-serif;
+  color: $text;
+}
+
+.counter {
+  background: $card;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  width: 280px;
+
+  h1 {
+    margin-top: 0;
+    font-size: 22px;
+  }
+
+  .number {
+    font-size: 60px;
+    margin: 20px 0;
+    color: $accent;
+    font-weight: bold;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+
+    button {
+      background: $accent;
+      color: $text;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.2s;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+}
